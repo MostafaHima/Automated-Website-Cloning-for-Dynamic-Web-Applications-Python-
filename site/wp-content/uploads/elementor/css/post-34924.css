@@ -1,0 +1,56 @@
+.elementor-34924 .elementor-element.elementor-element-b397cdb{--display:flex;--flex-direction:column;--container-widget-width:100%;--container-widget-height:initial;--container-widget-flex-grow:0;--container-widget-align-self:initial;--flex-wrap-mobile:wrap;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--padding-top:20px;--padding-bottom:20px;--padding-left:20px;--padding-right:20px;}.elementor-34924 .elementor-element.elementor-element-f2ce466{margin:0px 0px calc(var(--kit-widget-spacing, 0px) + 10px) 0px;}.elementor-34924 .elementor-element.elementor-element-f2ce466 img{width:17%;}.elementor-34924 .elementor-element.elementor-element-a25b93b .elementor-heading-title{font-size:18px;}.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-field-group{padding-right:calc( 10px/2 );padding-left:calc( 10px/2 );margin-bottom:10px;}.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-form-fields-wrapper{margin-left:calc( -10px/2 );margin-right:calc( -10px/2 );margin-bottom:-10px;}.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-field-group.recaptcha_v3-bottomleft, .elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-field-group.recaptcha_v3-bottomright{margin-bottom:0;}body.rtl .elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-labels-inline .elementor-field-group > label{padding-left:15px;}body:not(.rtl) .elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-labels-inline .elementor-field-group > label{padding-right:15px;}body .elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-labels-above .elementor-field-group > label{padding-bottom:15px;}.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-field-group > label{line-height:23px;}.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-field-type-html{padding-bottom:0px;}.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-field-group .elementor-field:not(.elementor-select-wrapper){background-color:#ffffff;}.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-field-group .elementor-select-wrapper select{background-color:#ffffff;}.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-button{font-size:12px;font-weight:800;line-height:7px;padding:15px 25px 15px 25px;}.elementor-34924 .elementor-element.elementor-element-242d5ea .e-form__buttons__wrapper__button-next{color:#ffffff;}.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-button[type="submit"]{color:#ffffff;}.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-button[type="submit"] svg *{fill:#ffffff;}.elementor-34924 .elementor-element.elementor-element-242d5ea .e-form__buttons__wrapper__button-previous{color:#ffffff;}.elementor-34924 .elementor-element.elementor-element-242d5ea .e-form__buttons__wrapper__button-next:hover{background-color:var( --e-global-color-secondary );color:#ffffff;}.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-button[type="submit"]:hover{background-color:var( --e-global-color-secondary );color:#ffffff;}.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-button[type="submit"]:hover svg *{fill:#ffffff;}.elementor-34924 .elementor-element.elementor-element-242d5ea .e-form__buttons__wrapper__button-previous:hover{color:#ffffff;}.elementor-34924 .elementor-element.elementor-element-242d5ea{--e-form-steps-indicators-spacing:20px;--e-form-steps-indicator-padding:30px;--e-form-steps-indicator-inactive-secondary-color:#ffffff;--e-form-steps-indicator-active-secondary-color:#ffffff;--e-form-steps-indicator-completed-secondary-color:#ffffff;--e-form-steps-divider-width:1px;--e-form-steps-divider-gap:10px;}#elementor-popup-modal-34924{background-color:rgba(0,0,0,.8);justify-content:center;align-items:center;pointer-events:all;}#elementor-popup-modal-34924 .dialog-message{width:500px;height:auto;}#elementor-popup-modal-34924 .dialog-close-button{display:flex;}#elementor-popup-modal-34924 .dialog-widget-content{box-shadow:2px 8px 23px 3px rgba(0,0,0,0.2);}/* Start custom CSS for form, class: .elementor-element-242d5ea */.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-field-group-satisfaction input {
+    display: none !important;
+}
+.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-field-group-satisfaction .elementor-field-option label {
+    border: 2px solid #000000;
+    border-radius: 50%;
+    padding: 6px 12px;
+}
+.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-field-group-satisfaction .elementor-field-option:first-child label {
+    padding: 6px 14.5px;
+}
+.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-field-group-satisfaction .elementor-field-option label:hover {
+    border: 3px solid var(--e-global-color-primary);
+}
+.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-field-group-satisfaction .elementor-field-option input:checked + label {
+    background: var(--e-global-color-primary);
+    color:#fff;
+}
+
+.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-field-group-bessoin .elementor-field-option {
+    border: 1px solid #d0d0d0;
+}
+.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-field-group-bessoin .elementor-field-option:hover {
+    border: 3px solid var(--e-global-color-primary) !important;
+}
+.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-field-group-bessoin .elementor-field-option:first-child {
+    border-bottom: 0;
+    border-radius:15px 15px 0 0;
+}
+.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-field-group-bessoin .elementor-field-option:last-child {
+    border-top: 0;
+    border-radius: 0 0 15px 15px;
+}
+
+.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-field-group-bessoin .elementor-field-option input {
+    display: none !important;
+}
+
+.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-field-group-bessoin .elementor-field-option label {
+    display: inline-flex;
+    width: 100%;
+    line-height: 42px;
+}
+.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-field-group-bessoin .elementor-field-option label:before {
+    content: "";
+    color: #000;
+    padding: 0 14px;
+    font-family: 'Font Awesome 6 Free';
+    font-size: 20px;
+}
+.elementor-34924 .elementor-element.elementor-element-242d5ea .elementor-field-group-bessoin .elementor-field-option input:checked + label:before {
+    content: "";
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900;
+    color: var(--e-global-color-primary);
+}/* End custom CSS */
